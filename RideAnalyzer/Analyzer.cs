@@ -1,9 +1,14 @@
+using CsvHelper;
+using RideReport.RideAnalyzer.Models;
+
 namespace RideReport.RideAnalyzer;
 
 public class Analyzer
 {
-    public void AnalyzeCsv(string csvFilePath)
+    public List<RideResult> AnalyzeCsv(string csvFilePath)
     {
-        // TODO: логика анализа CSV-файла здесь CsvHelper
+        using var csv = CsvReader.FromFile(csvFilePath, CsvReaderOptions.For<RideResult>());
+        var results = csv.GetRecords<RideResult>().ToList();
+        return results;
     }
 }

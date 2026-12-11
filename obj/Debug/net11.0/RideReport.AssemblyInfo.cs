@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RideReport")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+194107ac768f3d1976cac19bf52af32dd1cd8450")]
 [assembly: System.Reflection.AssemblyProductAttribute("RideReport")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RideReport")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
